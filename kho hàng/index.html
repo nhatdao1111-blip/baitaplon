@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý kho hàng - Kho hàng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>Quản lý kho hàng</header>
+  <nav class="sidebar">
+    <ul>
+      <li><a href="../trang chủ/index.html">Dashboard</a></li>
+      <li class="active"><a href="index.html">Kho hàng</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h1>Kho hàng</h1>
+
+    <form id="addProductForm" aria-label="Thêm sản phẩm mới">
+      <input type="text" id="productName" placeholder="Tên sản phẩm" required aria-required="true" />
+      <input type="number" id="productQty" placeholder="Số lượng" min="0" required aria-required="true" />
+      <button type="submit">Thêm sản phẩm</button>
+    </form>
+
+    <input type="text" id="searchInput" placeholder="Tìm kiếm sản phẩm..." aria-label="Tìm kiếm sản phẩm" />
+
+    <table id="productTable" aria-label="Danh sách sản phẩm">
+      <thead>
+        <tr>
+          <th>Tên sản phẩm</th>
+          <th>Số lượng</th>
+          <th>Cập nhật</th>
+          <th>Xóa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Điện thoại</td>
+          <td>120</td>
+          <td>
+            <input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Điện thoại">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Điện thoại">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Điện thoại">Xóa</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Laptop</td>
+          <td>85</td>
+          <td><input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Laptop">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Laptop">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Laptop">Xóa</button>
+          </td>
+        </tr>
+        <tr><td>Tai nghe</td>
+          <td>50</td>
+          <td>
+            <input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Tai nghe">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Tai nghe">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Tai nghe">Xóa</button>
+          </td>
+        </tr>
+        <tr><td>Sạc dự phòng</td>
+          <td>3</td>
+          <td><input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Sạc dự phòng">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Sạc dự phòng">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Sạc dự phòng">Xóa</button>
+          </td>
+        </tr>
+        <tr><td>Chuột máy tính</td>
+          <td>0</td>
+          <td>
+            <input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Chuột máy tính">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Chuột máy tính">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Chuột máy tính">Xóa</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Webcam</td>
+          <td>5</td>
+          <td>
+            <input type="number" min="0" class="update-qty" aria-label="Cập nhật số lượng sản phẩm Webcam">
+            <button class="update-btn" aria-label="Cập nhật số lượng sản phẩm Webcam">Cập nhật</button>
+          </td>
+          <td>
+            <button class="delete-btn" aria-label="Xóa sản phẩm Webcam">Xóa</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>>
+  <script src="script.js"></script>
+</body>
+</html>
