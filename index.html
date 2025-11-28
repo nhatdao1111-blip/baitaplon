@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý kho hàng - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>Quản lý kho hàng</header>
+  <nav class="sidebar">
+    <ul>
+      <li class="active"><a href="index.html">Trang chủ</a></li>
+      <li><a href="../kho hàng/index.html">Kho hàng</a></li>
+    </ul>
+  </nav>
+  <main class="content">
+    <h1>Dashboard</h1>
+    <section class="overview" aria-label="Tổng quan tồn kho">
+      <div class="card" id="totalProducts">10</div>
+      <div class="card" id="totalQuantity">322</div>
+    </section>
+    <section class="report-section" aria-label="Báo cáo bán hàng">
+      <h2>Báo cáo bán hàng tháng</h2>
+      <div class="bar-chart" id="salesChart" aria-label="Biểu đồ doanh thu bán hàng tháng"></div>
+      <div style="display:flex; justify-content: space-between; max-width:600px; margin: 0 auto;">
+        <div class="bar-label">Tháng 1</div>
+        <div class="bar-label">Tháng 2</div>
+        <div class="bar-label">Tháng 3</div>
+        <div class="bar-label">Tháng 4</div>
+        <div class="bar-label">Tháng 5</div>
+        <div class="bar-label">Tháng 6</div>
+      </div>
+    </section>
+    <section class="alert-section" aria-label="Cảnh báo hết hàng">
+      <h2>Cảnh báo sản phẩm hết hàng</h2>
+      <ul class="alert-list" id="alertList">
+        <li>sạc dự phòng (còn 3 sản phẩm)</li>
+        <li>chuột máy tính (còn 0 sản phẩm)</li>
+        <li>webcam (còn 5 sản phẩm)</li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
